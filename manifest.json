@@ -1,0 +1,10 @@
+{
+  "id": "canvas-stash",
+  "name": "CanvasStash",
+  "version": "1.0.0",
+  "minAppVersion": "1.7.2",
+  "description": "Copy Canvas cards, manage snippets and clipboard history, format text, reuse templates, and design connector routes.",
+  "author": "sysn1xlabs",
+  "authorUrl": "https://github.com/sysn1xlabs",
+  "isDesktopOnly": false
+}
